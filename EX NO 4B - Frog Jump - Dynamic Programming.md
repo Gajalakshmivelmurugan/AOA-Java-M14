@@ -14,8 +14,8 @@ A single integer n (1 ≤ n ≤ 45) – number of steps.
 
 A single integer – number of distinct ways to reach step n.
 
-#### Developed By: Mohamed Hameem Sajith J
-#### Register Number: 212223240090
+#### Developed By: Gajalakshmi V
+#### Register Number: 212223040047
 
 ## Algorithm
 1. If n is 1 or 2, directly return n as the number of ways.
