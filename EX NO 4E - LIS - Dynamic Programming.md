@@ -8,8 +8,8 @@ Input: nums = [10,9,2,5,3,7,101,18]
 Output: 4
 Explanation: The longest increasing subsequence is [2,3,7,101], therefore the length is 4.
 
-#### Developed By: Mohamed Hameem Sajith J
-#### Register Number: 212223240090
+#### Developed By: Gajalakshmi V
+#### Register Number: 212223040047
 
 ## Algorithm
 1. Initialize a DP array dp[] where each element starts as 1 (each number is an LIS of length 1 by itself).
