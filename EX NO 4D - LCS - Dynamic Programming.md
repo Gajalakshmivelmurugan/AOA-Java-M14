@@ -16,8 +16,8 @@ Constraints:
 1 <= text1.length, text2.length <= 1000
 text1 and text2 consist of only lowercase English characters.
 
-#### Developed By: Mohamed Hameem Sajith J
-#### Register Number: 212223240090
+#### Developed By: Gajalakshmi V
+#### Register Number: 212223040047
 
 ## Algorithm
 1. Create a DP table dp[m+1][n+1] initialized to zero.
