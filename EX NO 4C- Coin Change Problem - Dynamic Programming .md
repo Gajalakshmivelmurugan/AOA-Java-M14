@@ -16,8 +16,8 @@ You may assume that you have an infinite number of each kind of coin.
 4. After filling dp, check if dp[amount] is still larger than amount.
 5. If yes return -1 (not possible), otherwise return dp[amount] as the minimum coins required.
 
-#### Developed By: Mohamed Hameem Sajith J
-#### Register Number: 212223240090
+#### Developed By: Gajalakshmi V
+#### Register Number: 212223040047
 
 ## Program:
 ```java
