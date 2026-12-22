@@ -19,8 +19,8 @@ A single integer: Maximum net energy collectable from a contiguous block (wrappi
 Constraints:
 1 <= n <= 10^6
 
-#### Developed By: Mohamed Hameem Sajith J
-#### Register Number: 212223240090
+#### Developed By: Gajalakshmi V
+#### Register Number: 212223040047
 
 
 ## Algorithm
